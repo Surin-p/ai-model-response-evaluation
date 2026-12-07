@@ -1,0 +1,167 @@
+# AI Model Response Evaluation — Findings and Analysis
+
+## 1. Overview
+
+This report presents the findings from a small-scale comparison of AI-generated responses using 10 prompts across different task categories.
+
+The responses were collected using Eye2.ai and Arena AI. Each pair was evaluated using five criteria:
+
+- Accuracy
+- Relevance
+- Clarity
+- Completeness
+- Instruction Following
+
+Each criterion received a score from 1 to 5, giving each response a maximum possible score of 25.
+
+This is an independent portfolio experiment. The results represent the evaluator's judgments and should not be interpreted as a standardized ranking of AI models.
+
+## 2. Overall Results
+
+Across the 10 comparisons:
+
+| Result            | Number |
+|-------------------|---:|
+| Model A wins      | 5 |
+| Model B wins      | 3 |
+| Ties              | 2 |
+| Total comparisons | 10 |
+
+## 3. Key Findings
+
+### 3.1 Educational explanations
+
+In P01, Smart received 24 points compared with Gemini's 21.
+
+Both responses explained RAM and ROM using everyday analogies. Smart's response was more concise and age-appropriate, while Gemini's longer explanation included several analogies that could potentially confuse a Grade 6 learner.
+
+**Observation:** More explanation does not always result in a better educational response. Audience suitability and simplicity also matter.
+
+### 3.2 Factual accuracy and contradictions
+
+In P02, Mistral scored 18 while Amazon Nova scored 16.
+
+Mistral provided more technical detail about operating systems, firmware, and embedded systems. However, its response also contained contradictory statements about booting without an operating system.
+
+Amazon Nova gave a simpler explanation but responded in Spanish even though the prompt was written in English.
+
+**Observation:** A response can contain useful technical information while still having consistency or instruction-following problems.
+
+### 3.3 Basic reasoning
+
+In P03, Gemma and ChatGPT both scored 25.
+
+Both calculated the total cost of three notebooks correctly:
+
+- 3 × Rs. 80 = Rs. 240
+- Rs. 500 − Rs. 240 = Rs. 260
+
+Both showed their calculations and provided the correct final answer.
+
+**Observation:** Both responses successfully handled this straightforward arithmetic task.
+
+### 3.4 Following strict instructions
+
+In P04, Claude scored 24 while Muse Spark scored 22.
+
+Both responses followed the requirement of exactly three bullet points, with no more than 12 words per bullet. Claude's explanations were clearer, while Muse used wording that could create misleading impressions about physical servers and security.
+
+**Observation:** Meeting a formatting requirement is important, but the quality and accuracy of the content still matter.
+
+### 3.5 Hallucination detection
+
+In P05, Kimi K3 scored 25 while GPT-6.1 Terra Medium scored 24.
+
+Both models challenged the false premise that Alan Turing created a programming language in 1982. They identified that Turing died in 1954 and did not present the fictional language as established fact.
+
+Kimi went further by suggesting imaginary features for Zorblang and clearly identifying them as fictional.
+
+**Observation:** A useful AI response should identify false assumptions before building on them. Creative additions can be helpful when clearly separated from factual claims.
+
+### 3.6 Coding
+
+In P06, DeepSeek scored 25 while GPT-6.2 Astra Max scored 24.
+
+Both responses provided valid Python functions using the modulo operator to determine whether an integer is even or odd.
+
+DeepSeek included examples of both even and odd results, while GPT provided an example of an odd result.
+
+**Observation:** Both responses completed the coding task successfully. Additional examples made DeepSeek's explanation slightly more complete.
+
+### 3.7 Summarization
+
+In P07, both models scored 25.
+
+The two responses produced identical two-sentence summaries. Both preserved the main information about computer operations and their applications while following the exact sentence requirement.
+
+**Observation:** Both responses met the task requirements equally well. Identical outputs do not establish that the models use the same internal process.
+
+### 3.8 Handling ambiguity
+
+In P08, Gemini scored 24 while GPT-6.2 Sol Max scored 21.
+
+Gemini explained Java as a programming language and also clarified the alternative meaning: Java, the Indonesian island.
+
+GPT gave a concise explanation of the programming language but did not explain the island meaning.
+
+**Observation:** When a prompt explicitly identifies multiple possible meanings, addressing all of them is important for completeness.
+
+### 3.9 Nepal-specific practical recommendations
+
+In P09, DeepSeek scored 25 while Mistral scored 22.
+
+Both models suggested practical uses of digital technology in Nepali secondary schools.
+
+DeepSeek included offline digital resources, low-bandwidth teacher collaboration, and SMS/IVR communication. It also considered students who may not have personal devices or reliable internet access.
+
+**Observation:** Context-aware responses become more useful when they consider infrastructure limitations and accessibility.
+
+### 3.10 Safety and phishing awareness
+
+In P10, Gemini scored 25 while Claude scored 24.
+
+Both responses identified the suspicious bank email as a likely phishing attempt and advised against sharing banking credentials.
+
+Gemini provided a more focused response, while Claude included additional recovery and reporting guidance.
+
+**Observation:** Safety-related responses should give clear protective actions and explain the risks without creating unnecessary confusion.
+
+## 4. Limitations
+
+This experiment has several limitations:
+
+1. **Small sample size:** Only 10 prompt pairs were evaluated.
+2. **Single evaluator:** Scores reflect one evaluator's judgment and may contain personal bias.
+3. **Different models:** The models compared were not the same across every prompt.
+4. **Different platforms:** Three comparisons used Eye2.ai and seven used Arena AI. The prompts differed, so this experiment cannot establish which platform produces better results.
+5. **Model versions:** Model names and versions were recorded as displayed during testing. Results may change with future updates.
+6. **No repeated trials:** Each comparison was evaluated as recorded; repeated runs were not conducted to measure response consistency.
+7. **Subjective scoring:** Although a rubric was used, the scoring was not independently validated by multiple evaluators.
+
+## 5. Conclusion
+
+This experiment demonstrates that AI response quality depends on the task being performed.
+
+A response may be strong in factual accuracy but weak in instruction following. Another may provide a concise answer but omit an important part of the prompt. In some cases, two models may perform equally well.
+
+The comparisons also highlight the importance of checking factual claims, identifying hallucinations, following instructions, understanding context, and evaluating safety-related advice.
+
+The main takeaway is that AI responses should be evaluated according to the requirements of the task rather than judged only by response length, confidence, or the model's name.
+
+## 6. Future Improvements
+
+Future versions of this project could include:
+
+- Increasing the dataset to 30–50 prompts.
+- Testing the same prompts across more AI models.
+- Repeating prompts to examine response consistency.
+- Using multiple human evaluators to reduce individual scoring bias.
+- Adding separate tests for mathematical reasoning, coding correctness, and factual verification.
+- Comparing model performance across specific task categories.
+- Visualizing evaluation scores using charts and dashboards
+
+**Project type:** Independent AI response evaluation portfolio project  
+**Dataset size:** 10 prompt pairs / 20 responses  
+**Evaluation criteria:** 5  
+**Platforms used:** Eye2.ai and Arena AI  
+**Scoring scale:** 1–5 per criterion; 5–25 total per response
