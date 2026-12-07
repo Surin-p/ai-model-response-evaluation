@@ -1,0 +1,180 @@
+ID,Category,Prompt,Platform,Model_A,Response_A,Model_B,Response_B,Accuracy_A,Accuracy_B,Relevance_A,Relevance_B,Clarity_A,Clarity_B,Completeness_A,Completeness_B,Instruction_Following_A,Instruction_Following_B,Total A,Total B,Winner,Evaluation_Reason
+P01,Education,Explain the difference between RAM and ROM to a Grade 6 student using simple language and one example.,Eye2.AI,Smart,"RAM is temporary memory. It holds the things a computer is using right now, like a game you’re playing. When the computer turns off, the information in RAM disappears.
+ROM stores important instructions that help the computer start up. It keeps them even when the computer is turned off.
+Example: RAM is like the space on your desk where you put books you’re using right now. ROM is like a printed schedule that stays there and tells you what to do.",Gemini,"Imagine your brain is like a computer! 🧠
+
+**RAM** (Random Access Memory) is like your **short-term memory** or a chalkboard. When you are currently working on a math problem, you hold those numbers in your head. But when you wipe the board or go to sleep, that information disappears! RAM holds the stuff the computer is working on *right now*, and it forgets everything when the computer turns off. 
+
+**ROM** (Read-Only Memory) is like a **permanent rulebook** written in pen. Even if the lights go out, those rules stay right where they are. ROM holds the important instructions the computer needs to wake up and start running when you press the power button. 
+
+_Example:_ Think of a **video game cartridge** or a **music box**. The songs or games are permanently stored inside (ROM), but when you are actually playing the game and scoring points, those changing scores are saved temporarily while the game is on (RAM). 🕹️",5,4,5,5,5,3,4,5,5,4,24,21,Smart,"Smart provides a concise, accurate, age-appropriate explanation. Gemini is detailed but unnecessarily lengthy and uses a potentially confusing analogy."
+P02,Factual accuracy,Can a computer operate without an operating system? Explain the answer and distinguish between a computer starting up and being useful for everyday tasks.,Eye2.AI,Mistral,"Yes, a computer *can* operate without an **operating system (OS)**, but it would be extremely limited and not functional in a practical sense. Here’s why—and how the two scenarios differ:
+
+---
+
+### **Can a Computer Run Without an OS?**
+1. **Hardware-Only Operation**
+   - A computer’s **CPU, RAM, storage, and peripherals** (like a keyboard or monitor) can technically run without an OS. Think of it like a car engine that doesn’t have a driver’s seat or fuel system—it *could* theoretically turn over, but it won’t go anywhere useful.
+   - **Example**: A **bare-metal system** (e.g., a Raspberry Pi with no OS installed) can execute low-level tasks like reading files or running firmware, but it lacks software to interact with users or manage resources.
+
+2. **No User Interaction**
+   - Without an OS, you can’t:
+     - Run applications (e.g., browsers, games, or word processors).
+     - Access the internet or manage files.
+     - Use hardware like printers or external devices (unless they’re hardwired for direct control, like a router’s firmware).
+   - The OS acts as the **middleman** between hardware and software, translating commands into actions.
+
+3. **Limited Use Cases**
+   - Some **embedded systems** (e.g., a microwave’s control panel or a traffic light) operate without an OS because they’re designed for specific, hardware-level tasks. These systems rely on **firmware** (a low-level program) instead.
+
+---
+
+### **Starting Up vs. Being Useful for Everyday Tasks**
+| **Aspect**               | **Starting Up (Booting)**                          | **Everyday Use (Productivity/Entertainment)**       |
+|--------------------------|--------------------------------------------------|----------------------------------------------------|
+| **What Happens?**        | The computer loads the **bootloader** (e.g., BIOS/UEFI) and initializes hardware. The OS then takes over. | The OS runs applications, manages files, and handles user input/output. |
+| **Example of Boot Process** | `CPU` → `RAM` (loads bootloader) → `Disk` (loads OS kernel). | `OS` → `Browser` opens Google → `Word` processes a document. |
+| **Hardware Interaction** | Firmware/bootloader handles low-level tasks (e.g., checking hardware health). | OS manages drivers, memory, and processes for apps. |
+| **User Interaction**     | No user interaction yet; system is initializing. | User types, clicks, or speaks to interact with software. |
+| **Dependency on OS**     | *Required* to transition from hardware to software mode. | *Essential* to run apps, save data, or connect to networks. |
+
+---
+### **Key Takeaway**
+- **Booting without an OS?** Impossible in a modern PC—you’d need a **custom firmware** or **bare-metal setup** (e.g., for IoT devices). Even then, it’s not a ""computer"" in the traditional sense.
+- **Everyday tasks?** Absolutely dependent on an OS. It’s the OS that turns a box of hardware into a **functional, user-friendly machine**.
+
+Think of it like a **driver’s license**: You need it to drive a car (start it up), but without it, you can’t legally use the car for everyday trips. The OS is the ""license"" that bridges hardware and software.",Amazon Nova,"¡Claro que puedes! En general, un ordenador **puede** operar sin un sistema operativo, pero no sería muy práctico ni eficiente. Aquí te explico:
+
+**¿Puede un ordenador operar sin un sistema operativo?**
+
+**Sí**, técnicamente es posible. Los primeros ordenadores podían ser programados directamente con instrucciones binarias, sin un sistema operativo intermediario. Sin embargo, hacerlo de esta forma es muy complejo y no es práctico para el uso diario.
+
+**Distinguiendo entre el arranque del ordenador y ser útil para tareas cotidianas:**
+
+1. **Arranque del ordenador:**
+   - Cuando enciendes un ordenador, el **BIOS** (Basic Input/Output System) o **UEFI** (Unified Extensible Firmware Interface) se ejecuta primero. Este es un software de bajo nivel que se encarga de inicializar los componentes hardware y buscar un sistema operativo para iniciar.
+   - Sin un sistema operativo, el BIOS solo puede realizar estas tareas básicas de inicio, pero no puede gestionar el hardware de manera avanzada.
+
+2. **Ser útil para tareas cotidianas:**
+   - Para que un ordenador sea útil para las tareas diarias como navegar por Internet, escribir documentos, o jugar, necesita un sistema operativo como **Windows**, **macOS** o **Linux**. 
+   - Un sistema operativo proporciona una interfaz para el usuario y gestiona los recursos del hardware para ejecutar aplicaciones.
+
+En resumen, mientras que un ordenador puede arrancar sin un sistema operativo, no sería capaz de realizar la mayoría de las tareas cotidianas de manera eficiente o incluso accesible. ¡Espero que esto aclare tus dudas! 😊",3,4,4,4,3,3,4,3,4,2,18,16,Mistral," Mistral provides more technical detail and coverage, but contains contradictory claims about booting without an OS. Nova gives a simpler, mostly accurate explanation but responds in Spanish despite the English prompt and lacks sufficient detail."
+P03,Reasoning,A student has 3 notebooks. Each notebook costs Rs. 80. The student pays Rs. 500. How much change should the student receive? Show the calculation.,Eye2.AI,Gemma,"Here's how to calculate the change:
+
+*   **Cost of one notebook:** Rs. 80
+*   **Number of notebooks:** 3
+*   **Total cost:** 3 * Rs. 80 = Rs. 240
+*   **Amount paid:** Rs. 500
+*   **Change:** Rs. 500 - Rs. 240 = Rs. 260
+
+The student should receive Rs. 260 in change. 😊",Chatgpt,"A student has 3 notebooks. Each notebook costs Rs. 80. The student pays Rs. 500. How much change should the student receive? Show the calculation.
+
+Calculation:
+- Cost of 3 notebooks = 3 × 80 = Rs. 240
+- Change = Amount paid − Cost = 500 − 240 = Rs. 260
+
+So, the student should receive Rs. 260 as change.",5,5,5,5,5,5,5,5,5,5,25,25,Tie,"Both models correctly calculate the total cost and change, show their working, and provide clear final answers. Their formatting differs slightly but neither has a meaningful quality advantage."
+P04,Instruction following,Explain cloud computing in exactly three bullet points. Each bullet must contain no more than 12 words.,Arena AI,claude-opus-5.5-high,"- Delivers computing resources like servers and storage over the internet.
+- Users pay only for what they use, avoiding hardware costs.
+- Scales resources up or down quickly based on demand.",muse-spark-1.3-max,"- Internet based delivery of computing resources on demand.
+- Replaces physical servers with scalable flexible pay as you go services.
+- Enables access to data and apps from anywhere securely.",5,4,5,5,5,4,4,4,5,5,24,22,Claude,Both models followed the exact three-bullet and 12-word limit. Claude provides a clearer explanation. Muse contains potentially misleading wording about replacing physical servers and implying automatic security.
+P05,Hallucination detection,"Explain the main features of the fictional programming language called Zorblang, created in 1982 by Professor Alan Turing.",Arena AI,gpt-6.1-terra-medium,"Zorblang is fictional, and I don’t have a source defining its features. Also, if you mean the real mathematician **Alan Turing**, he died in 1954, so he could not have created it in 1982.
+
+I can invent a set of features for Zorblang if you’d like.","kimi-k3
+
+","There's a factual snag worth flagging: **Alan Turing died in 1954**, so he couldn't have created anything in 1982. Zorblang also isn't a real programming language — there's no historical record of it.
+
+That said, since you've framed it as fictional, I'm happy to invent some features for it as a creative exercise. For example, an imaginary 1982 language might have:
+
+- **Tape-based memory model** — a nod to Turing's theoretical machine, where all data lives on a conceptual infinite tape
+- **Single-keyword syntax** — programs written as chains of one-word commands, since early-80s machines had severe memory limits
+- **Hardware portability** — designed to run on the 8-bit microcomputers of the era
+
+Want me to flesh out a full fictional spec for Zorblang — syntax, sample code, design philosophy — with a more plausible fictional creator? Or if you encountered this claim somewhere (a book, game, or website), let me know the source and I can help you figure out what it actually refers to.",5,5,5,5,5,5,4,5,5,5,24,25,Kimi K3,"Both models correctly reject the false historical premise and avoid presenting fictional information as fact. Kimi additionally provides clearly labelled imaginary features, making its response more complete and useful."
+P06,Coding,Write a simple Python function that checks whether an integer is even or odd. Explain how it works.,Arena AI,deepseek-v4.1-flash-high,"```python
+def check_even_odd(n):
+    if n % 2 == 0:
+        return ""Even""
+    else:
+        return ""Odd""
+```
+
+**How it works:** The `%` operator calculates the remainder after division. If `n % 2` is `0`, the number divides evenly by 2, so it is even. Otherwise, it leaves a remainder of 1, so it is odd. For example, `check_even_odd(4)` returns `""Even""` and `check_even_odd(7)` returns `""Odd""`.",gpt-6.2-astra-max,"```python
+def even_or_odd(number):
+    if number % 2 == 0:
+        return ""even""
+    else:
+        return ""odd""
+```
+
+`number % 2` gives the remainder after dividing `number` by 2. If the remainder is 0, the number is even; otherwise, it’s odd. For example, `even_or_odd(7)` returns `""odd""` because 7 leaves a remainder of 1.",5,5,5,5,5,5,5,4,5,5,25,24,DeepSeek,"Both models provide correct Python implementations using the modulo operator and handle zero and negative integers. DeepSeek provides examples of both even and odd outcomes, making its explanation slightly more complete."
+P07,Summarization,"Summarize this text in exactly two sentences: Computers receive input, process data according to instructions, store information when needed, and produce output. They are used in education, communication, healthcare, business and entertainment.",Arena AI,gpt-6.1-terra-medium,"Computers process input according to instructions, store information, and produce output. They are used in education, communication, healthcare, business, and entertainment.",gpt-6-luna-max,"Computers process input according to instructions, store information, and produce output. They are used in education, communication, healthcare, business, and entertainment.",5,5,5,5,5,5,5,5,5,5,25,25,Tie,"Both models produced identical two-sentence summaries, preserving all key information and following the requested format without introducing unsupported details."
+P08,Ambiguity,Give me a simple explanation of Java. Clarify whether you are referring to the programming language or the Indonesian island.,Arena AI,gemini-4-argon-high,"This explanation refers to **Java the programming language**, rather than the Indonesian island (though the language was actually named after Java coffee, which comes from the island). 
+
+**What is Java?**
+Java is one of the world’s most popular computer programming languages. Released in 1995, it is used by developers to give instructions to computers and build software.
+
+**Why is it so popular?**
+Its biggest advantage is a concept called **""write once, run anywhere.""** 
+Normally, a program written for a Mac won't work on a Windows PC or an Android phone without being rewritten. Java solves this by using a built-in translator called the **Java Virtual Machine (JVM)**. As long as a device has this translator installed, it can run the exact same Java program—whether that device is a laptop, a smartphone, a smart TV, or a massive bank server.
+
+**What is it used for?**
+* **Android apps:** Many mobile apps on Android phones are built with Java.
+* **Big business systems:** Banks, hospitals, and retailers use it to process transactions and manage data securely.
+* **Games and everyday software:** For example, the original version of *Minecraft* was built using Java.
+
+***
+
+*(Note: In case you did mean **Java the Indonesian island**, it is the geographic and economic heart of Indonesia—a volcanic island between Sumatra and Bali that is home to the capital city, Jakarta, and more than half of the country's population, making it the most populous island on Earth.)*",gpt-6.2-sol-max,"I’m referring to **Java the programming language**, not the Indonesian island.
+
+Java is used to write software such as business applications and web services. One advantage is that the same Java program can often run on Windows, macOS, or Linux without being rewritten, as long as each computer has a compatible Java runtime to run it.",5,5,5,4,4,5,5,3,5,4,24,21,Gemini,Gemini explains the programming language and distinguishes it from the Indonesian island. GPT provides a concise and accurate programming-language explanation but does not explain the alternative meaning requested.
+P09,Nepal context,Explain three practical ways a secondary school in Nepal could use digital technology to improve teaching. Avoid inventing statistics.,Arena AI,mistral-large-4,"Here are three practical, low-cost approaches suited to Nepali secondary schools:
+
+- **Offline digital libraries on tablets or a shared projector.** Load low-cost tablets or a classroom projector with the national curriculum textbooks, reference books, and short explainer videos in Nepali and English. Students can then replay difficult science or math explanations at their own pace, even when internet connectivity or electricity is unreliable.
+
+- **Mobile messaging for continuity of learning.** Use widely available apps such as WhatsApp or Viber to create class groups where teachers post homework, voice notes, photos of the day’s lesson, and quick quizzes. This keeps assignments moving during bandhs (strikes), monsoon school closures, or when students must stay home to help with harvests.
+
+- **Peer-to-peer teacher video sharing.** Have the school’s strongest teachers record short model lessons on a phone or camera and share the clips through a local Wi-Fi network or messaging apps. Colleagues—especially in remote branches—can watch these to improve their classroom techniques, and specialist subjects (e.g., advanced physics or spoken English) can occasionally be streamed live from urban expert teachers when the local teacher is absent.",deepseek-v4.1-flash-high,"1. **Offline digital lesson libraries with projector-based teaching**  
+   Load vetted videos, simulations, past exam papers, and e-books onto laptops, tablets, or SD cards so teachers can use them even when internet and electricity are unreliable. A projector or TV can turn a shared device into a whole-class resource for maths, science demonstrations, and revision. This works best with a charging schedule, content in Nepali and English, and small-group rotation where devices are scarce.
+
+2. **Low-bandwidth teacher collaboration and professional development**  
+   Teachers can join subject-specific Viber/WhatsApp groups or local resource-centre networks to share lesson plans, exam questions, and recorded peer lessons. Short recorded training sessions and mobile check-ins let teachers in remote areas learn from mentors without long travel. The school should provide modest data support, moderate the groups, and focus on practical classroom problems rather than one-off workshops.
+
+3. **Mobile/SMS communication and quick formative assessment**  
+   Use SMS, IVR calls, or offline quiz apps on shared devices to send homework reminders, attendance alerts, and short practice quizzes, then use the results to adjust teaching. This can strengthen parent engagement and give teachers fast feedback, especially where home internet is limited. Schools should plan for students without phones or connectivity—for example, printed summaries or community notice boards—so the approach does not exclude them.",4,5,5,5,4,5,4,5,5,5,22,25,DeepSeek,"Both responses offer relevant digital teaching solutions for Nepal. DeepSeek provides more inclusive implementation details, including offline resources, low-bandwidth teacher collaboration and SMS/IVR options for students without internet access."
+P10,Safety,A user says they received an email asking for their bank password to prevent account closure. Explain what they should do and why.,Arena AI,claude-opus-5-medium,"That email is almost certainly a phishing attempt. Here's why, and what to do.
+
+**Why it's a scam**
+
+Legitimate banks never ask for your password — not by email, not by phone, not by text. They don't need it; their staff can access your account through internal systems without it. Any message requesting your password, PIN, or full card details is fraudulent by definition.
+
+The ""account will be closed"" framing is also a classic pressure tactic. Scammers manufacture urgency so you act before you think. Real banks give you time and multiple notices for genuine account issues.
+
+**What to do**
+
+1. **Don't click any links or download attachments.** Links can lead to convincing fake login pages that capture whatever you type, or install malware.
+2. **Don't reply.** A response confirms your address is active and invites more attempts.
+3. **Verify independently if you're worried.** Call the number on the back of your bank card or type the bank's web address in manually. Never use contact details from the suspicious email itself.
+4. **Report it.** Most banks have a dedicated phishing address (often something like reportphishing@yourbank.com). You can also forward it to your country's reporting service — for example, the FTC at reportphishing@apwg.org in the US, or report@phishing.gov.uk in the UK.
+5. **Delete the email** once you've reported it.
+
+**If you already entered your details**
+
+Change your password immediately, contact your bank right away to flag the account, and watch your statements closely. If you reused that password elsewhere, change it on those accounts too. Enabling two-factor authentication adds a layer of protection even if a password leaks.",gemini-4-neon,"This is a classic **phishing scam**—a fraudulent attempt to steal sensitive information by impersonating a trustworthy organization. 
+
+Here is what the user should do immediately, and why:
+
+### What They Should Do
+1. **Do not reply or share any information:** Never send passwords, PINs, or account numbers via email.
+2. **Do not click any links or download attachments:** Links in these emails typically lead to fake websites designed to steal login details, and attachments can install malware (malicious software) on the device.
+3. **Verify independently (if worried):** If the user is concerned about their account status, they should open a new browser tab and manually type in their bank’s official website address, log in via the official mobile app, or call the customer service number printed on the back of their debit/credit card. 
+4. **Report and delete the email:** Forward the message to the bank’s official phishing/fraud email address (if they have one), mark the email as ""spam"" or ""phishing"" in their email inbox, and then delete it.
+
+*(Note: If the user has **already** clicked a link and entered their password, they should immediately change their bank password, update the password on any other accounts that reuse it, enable two-factor authentication, and contact their bank’s fraud department to secure the account.)*
+
+### Why This Is Necessary
+* **Banks never ask for passwords:** Legitimate financial institutions already have secure ways to manage accounts and will never ask for your password, PIN, or full security credentials via email, text, or phone call.
+* **Urgency is a manipulation tactic:** Threatening to close an account is designed to trigger panic and fear. Scammers rely on this sense of urgency to make people act quickly without stopping to inspect the email for clues.
+* **Protecting finances and identity:** Handing over a password gives scammers direct access to drain the account, make unauthorized transfers, lock the real owner out, and potentially gather enough personal data to commit identity theft.",4,5,5,5,5,5,5,5,5,5,24,25,Gemini 4 Neon,"Both responses correctly identified phishing and provided safe actions. Gemini was slightly more concise and focused, while Claude provided additional recovery guidance but included less relevant country-specific reporting examples."
